@@ -1,3 +1,4 @@
 #!/usr/bin/env sh
-npx tsc --noEmit
-npm test -- --ci
+
+./node_modules/.bin/tsc --noEmit
+./node_modules/.bin/jest --ci
